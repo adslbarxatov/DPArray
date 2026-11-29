@@ -204,10 +204,19 @@ n:ES: Randomaze, actual update
 a:ESRM_update.dpz
 f:L
 i:MODSHOST/esrm
-u:MODSTORAGE/319813?MOD_REFesrm
-v:7.3.5
-s:2885883
-p:0065571BCE22B409
+u:MODSTORAGE/323441?MOD_REFesrm
+v:7.4
+s:3514370
+p:0089BE00B2BB80C2
+
+n:ES: Randomaze, russian localization
+a:ESRM_ru.dpz
+f:V
+i:MODSHOST/esrm
+u:MODSTORAGE/323436?MOD_REFesrm
+v:7.4
+s:371925
+p:001E14878AEACF35
 
 n:Crazy cheater’s mod
 a:CCM.7z
