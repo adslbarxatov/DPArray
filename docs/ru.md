@@ -323,7 +323,7 @@ DPArray выполняет установку, деинсталляцию, пр�
 
 
 ### ESHQ
-:us: &#x3000;
+:us: :ru: &#x3000;
 <img src="/DPArray/img/Win.png" width="16"> <img src="/DPArray/img/VC.png" width="16"> &#x3000;
 :earth_africa: [Описание мода](https://moddb.com/mods/eshq) &#x3000;
 :tv: [Демо видео](https://youtube.com/playlist?list=PLe7qKwHNkZTvsbUZk6lh-IgkCwrQ6yZOL) &#x3000;
@@ -339,7 +339,7 @@ DPArray выполняет установку, деинсталляцию, пр�
 
 
 ### ES: Randomaze
-:us: &#x3000;
+:us: :ru: &#x3000;
 <img src="/DPArray/img/Win.png" width="16"> <img src="/DPArray/img/NF10.png" width="16"> <img src="/DPArray/img/VC.png" width="16"> &#x3000;
 :earth_africa: [Описание мода](https://moddb.com/mods/esrm) &#x3000;
 :page_with_curl: [Руководство](https://adslbarxatov.github.io/Randomaze) &#x3000;
