@@ -1,5 +1,9 @@
 DPArray: changes log
 
+Version 9.0:
+• Internal assemblies have been updated;
+• Updated the method of retrieving of the release version
+
 Version 8.9.8:
 • Fixed the incorrect status detection for ESHQ packages;
 • Videoguides have been updated

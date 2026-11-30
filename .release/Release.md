@@ -1,19 +1,19 @@
+﻿⁑ 9.0 ⁑
+
 _en_us_
 
-- Fixed the incorrect status detection for ESHQ packages;
-- Videoguides have been updated;
 - Internal assemblies have been updated;
-- Fixed the incorrect triggering of the autoupdate;
-- Updated the set of default deployment flags
+- Updated the method of retrieving of the release version;
+- Fixed the incorrect status detection for ESHQ packages;
+- Videoguides have been updated
 
 ⁂
 
 _ru_ru_
 
-- Исправлено некорректное определение статуса для пакетов ESHQ;
-- Обновлены видеоруководства пользователя;
 - Обновлены внутренние сборки приложения;
-- Исправлено некорректное переключение автообновления;
-- Обновлён набор флагов развёртывания по умолчанию
+- Обновлён метод получения версии релиза;
+- Исправлено некорректное определение статуса для пакетов ESHQ;
+- Обновлены видеоруководства пользователя
 
 ⁂
