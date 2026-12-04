@@ -47,8 +47,8 @@ p:00338B99FA3CF6F1
 n:Image finder
 a:ImageFinder.dp
 f:0
-v:1.5
-p:00086DA50FF9EA73
+v:1.5.1
+p:00086DA5B2108857
 
 n:JokesArray
 a:JokesArray.dpz
@@ -307,7 +307,7 @@ v:7.0.1
 n:Image finder
 f:FVD
 i:MS_STORE/9N6SRC1T8BHK
-v:1.5
+v:1.5.1
 
 n:JokesArray
 f:FVD
