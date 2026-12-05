@@ -101,8 +101,8 @@ p:0013AE645C296AC8
 n:Name updater
 a:NameUpdater.dp
 f:0
-v:1.2
-p:000A7910514BA926
+v:1.2.1
+p:000A7910AE668773
 
 n:OS macros executor
 a:OSMacrosExecutor.dp
@@ -113,8 +113,8 @@ p:000D7F1971320755
 n:Screen shooter
 a:ScreenShooter.dp
 f:0
-v:3.6.8
-p:000A7B466049AC51
+v:3.6.9
+p:000A7D46664CC67E
 
 n:SudokuArray
 a:SudokuArray.dp
@@ -342,12 +342,12 @@ v:8.6.2
 n:Name updater
 f:FVD
 i:MS_STORE/9MZ32VGK6SF2
-v:1.2
+v:1.2.1
 
 n:Screen shooter
 f:FVD
 i:MS_STORE/9NHVH857DV1S
-v:3.6.8
+v:3.6.9
 
 n:SudokuArray
 f:FVD
