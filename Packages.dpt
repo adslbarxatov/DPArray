@@ -119,14 +119,14 @@ p:000A7D46664CC67E
 n:SudokuArray
 a:SudokuArray.dp
 f:A
-v:6.0.4
-p:000CA5165782F57B
+v:6.0.5
+p:000CA5162BA5EDCD
 
 n:TextStats
 a:TextStats.dp
 f:0
-v:2.0.1
-p:000AD56A5005407A
+v:2.0.2
+p:000AD56A07F0EB83
 
 n:UniObserver
 a:UniObserver.dp
@@ -352,12 +352,12 @@ v:3.6.9
 n:SudokuArray
 f:FVD
 i:MS_STORE/9NZ1DLGFK0WZ
-v:6.0.4
+v:6.0.5
 
 n:TextStats
 f:FVD
 i:MS_STORE/9PJRQFC4F6RK
-v:2.0.1
+v:2.0.2
 
 n:UniObserver
 f:FVD
