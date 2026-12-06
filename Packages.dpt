@@ -131,8 +131,8 @@ p:000AD56A5005407A
 n:UniObserver
 a:UniObserver.dp
 f:0
-v:1.0.4
-p:0008224A5777606A
+v:1.0.5
+p:0008244A992CBEA6
 
 n:Vice city toolset
 a:ViceCityToolset.dpz
@@ -362,7 +362,7 @@ v:2.0.1
 n:UniObserver
 f:FVD
 i:MS_STORE/9NVZ51RL54K4
-v:1.0.3
+v:1.0.5
 
 
 
