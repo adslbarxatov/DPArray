@@ -94,9 +94,9 @@ n:KassArrayPR
 a:KassArrayPR.dpz
 f:FA
 l:r
-v:8.6.2
-s:571513
-p:0013AE645C296AC8
+v:8.6.4
+s:571620
+p:0013B0644AA68F77
 
 n:Name updater
 a:NameUpdater.dp
@@ -267,7 +267,7 @@ u:GIT_LINK/KassArrayPR/GIT_PATH/DEFFILE
 a:KassArrayPR.apk
 f:FV
 l:r
-v:8.6.2
+v:8.6.4
 s:25364469
 
 n:SudokuArray
@@ -337,7 +337,7 @@ n:KassArrayPR
 f:FVD
 l:r
 i:MS_STORE/9NBKLN7493ZL
-v:8.6.2
+v:8.6.4
 
 n:Name updater
 f:FVD
@@ -396,7 +396,7 @@ n:KassArrayPR
 f:FVD
 i:GP_STOREcom.RD_AAOW.KassArrayPR
 l:r
-v:8.6.2
+v:8.6.4
 
 n:SudokuArray
 f:FVD
