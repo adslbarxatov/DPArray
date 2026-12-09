@@ -86,9 +86,9 @@ n:KassArrayHC
 a:KassArrayHC.dpz
 f:FA
 l:r
-v:8.6.3
-s:524572
-p:0011B124F3D5B92F
+v:8.6.5
+s:524547
+p:0011B32460585F2C
 
 n:KassArrayPR
 a:KassArrayPR.dpz
@@ -259,8 +259,8 @@ u:GIT_LINK/KassArrayHC/GIT_PATH/DEFFILE
 a:KassArrayHC.apk
 f:FV
 l:r
-v:8.6.3
-s:25683957
+v:8.6.5
+s:25704437
 
 n:KassArrayPR
 u:GIT_LINK/KassArrayPR/GIT_PATH/DEFFILE
@@ -331,7 +331,7 @@ n:KassArrayHC
 f:FVD
 l:r
 i:MS_STORE/9ND98F4C4Q60
-v:8.6.3
+v:8.6.5
 
 n:KassArrayPR
 f:FVD
@@ -390,7 +390,7 @@ n:KassArrayHC
 f:FVD
 i:GP_STOREcom.RD_AAOW.TextToKKT
 l:r
-v:8.6.3
+v:8.6.5
 
 n:KassArrayPR
 f:FVD
