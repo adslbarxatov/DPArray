@@ -119,8 +119,8 @@ p:000A7D46664CC67E
 n:SudokuArray
 a:SudokuArray.dp
 f:A
-v:6.0.5
-p:000CA5162BA5EDCD
+v:6.1
+p:000CA916CC4A0B0E
 
 n:TextStats
 a:TextStats.dp
@@ -274,8 +274,8 @@ n:SudokuArray
 u:GIT_LINK/SudokuArray/GIT_PATH/DEFFILE
 a:SudokuArray.apk
 f:FV
-v:6.0.4
-s:25544981
+v:6.1
+s:26000442
 
 n:TextStats
 u:GIT_LINK/TextStats/GIT_PATH/DEFFILE
@@ -352,7 +352,7 @@ v:3.6.9
 n:SudokuArray
 f:FVD
 i:MS_STORE/9NZ1DLGFK0WZ
-v:6.0.5
+v:6.1
 
 n:TextStats
 f:FVD
@@ -401,7 +401,7 @@ v:8.6.4
 n:SudokuArray
 f:FVD
 i:GP_STOREcom.RD_AAOW.SudokuSolver
-v:6.0.4
+v:6.1
 
 n:TextStats
 f:FVD
