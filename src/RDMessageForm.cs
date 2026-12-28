@@ -46,11 +46,6 @@ namespace RD_AAOW
 		CenterText = 0x0010,
 
 		/// <summary>
-		/// Сообщение фиксированной малой ширины
-		/// </summary>
-		LockSmallSize = 0x0020,
-
-		/// <summary>
 		/// Сообщение без звука
 		/// </summary>
 		NoSound = 0x0040,
@@ -204,6 +199,66 @@ namespace RD_AAOW
 			}
 
 		// Основная инициализация формы
+		private string InboundText (string OldText, int MaxWidth)
+			{
+			if (string.IsNullOrWhiteSpace (OldText))
+				return "";
+
+			string newText = OldText.Replace ("\r", "");
+			string[] texts = newText.Split (['\n'], StringSplitOptions.None);
+
+			for (int i = 0; i < texts.Length; i++)
+				{
+				// Контроль длины
+				int width = TextRenderer.MeasureText (texts[i], Label01.Font).Width;
+				if (width <= MaxWidth)
+					continue;
+
+				// Определение масштаба
+				string[] words = texts[i].Split ([' ', '\t'], StringSplitOptions.RemoveEmptyEntries);
+				float letterWidth = (float)width / (texts[i].Replace (" ", "").Replace ("\t", "").Length);
+				int maxLineLength = (int)(MaxWidth / letterWidth);
+
+				// Сборка строки с дроблением
+				string newLine = "";
+				int len = 0;
+				for (int j = 0; j < words.Length; j++)
+					{
+					if (len + words[j].Length > maxLineLength)
+						{
+						len = 0;
+						newLine = newLine.TrimEnd () + RDLocale.RN;
+						}
+
+					len += words[j].Length;
+					newLine += words[j];
+
+					if (j < words.Length - 1)
+						{
+						len++;
+						newLine += " ";
+						}
+					}
+
+				texts[i] = newLine;
+				}
+
+			// Сборка результата
+			newText = "";
+			for (int i = 0; i < texts.Length; i++)
+				{
+				newText += texts[i];
+
+				if (i < texts.Length - 1)
+					newText += RDLocale.RN;
+				}
+
+			newText = newText.Trim ();
+
+			// Завершено
+			return newText;
+			}
+
 		private void RDMessageFormInit (RDMessageFlags Flags, string Message,
 			string ButtonOneName, string ButtonTwoName, string ButtonThreeName,
 			RDLanguages CurrentInterfaceLanguage, uint Timeout)
@@ -234,9 +289,9 @@ namespace RD_AAOW
 
 				if (InputTextBox.MaxLength > 30)
 					{
-					Label01.Width += this.Width;
-					InputTextBox.Width += this.Width;
-					this.Width *= 2;
+					float v = InputTextBox.MaxLength / 30.0f;
+					Label01.Width = (int)(Label01.Width * v);
+					InputTextBox.Width = (int)(InputTextBox.Width * v);
 					}
 				}
 
@@ -245,7 +300,7 @@ namespace RD_AAOW
 			// Обработка текста и подгонка ширины окна
 			if (!string.IsNullOrWhiteSpace (Message))
 				{
-				Label01.Text = Message.Replace ("\n", RDLocale.RN).Replace ("\r\r", "\r");
+				Label01.Text = InboundText (Message, 3 * Label01.Width / 2);
 				Label01.SelectionLength = 0;
 
 				if (Flags.HasFlag (RDMessageFlags.CenterText))
@@ -253,16 +308,12 @@ namespace RD_AAOW
 
 				if (!inputBox && !languageSelector)
 					{
-					// Определение ширины
-					if ((Message.Replace ("\n", "").Replace ("\r", "").Length > 150) &&
-						(TextRenderer.MeasureText (Message, Label01.Font).Width > Label01.Width))
-						{
-						if (!Flags.HasFlag (RDMessageFlags.LockSmallSize))
-							{
-							Label01.Width += this.Width;
-							this.Width *= 2;
-							}
-						}
+					int width = Label01.PreferredSize.Width;
+					if (width < Label01.Width / 2)
+						width = Label01.Width / 2;
+
+					this.Width = width + 12 * 2;
+					Label01.Width = this.Width - 2 * Label01.Left;
 
 					// Определение высоты
 					Label01.Height = (Label01.GetLineFromCharIndex (int.MaxValue) + 2) *
@@ -483,6 +534,13 @@ namespace RD_AAOW
 				Button03.BackColor = this.BackColor;
 				Button03.ForeColor = RDInterface.GetInterfaceColor (RDInterfaceColors.DefaultText);
 				}
+
+			// Отмена укорачивания по ширине текста
+			if (Button03.Enabled && (this.Width < Button03.Width * 3 + 6 * 2 + 18 * 2))
+				this.Width = Button03.Width * 3 + 6 * 2 + 18 * 2;
+			else if (Button02.Enabled && (this.Width < Button02.Width * 2 + 6 * 1 + 18 * 2))
+				this.Width = Button02.Width * 2 + 6 * 1 + 18 * 2;
+			Label01.Width = this.Width - 2 * Label01.Left;
 
 			// Выравнивание
 			if (!Button02.Enabled)
