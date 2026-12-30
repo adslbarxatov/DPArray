@@ -62,29 +62,29 @@ n:KassArrayDA
 a:KassArrayDA.dpz
 f:FA
 l:r
-v:8.6.4
-s:560634
-p:0013C1E91AACA3CF
+v:8.6.8
+s:561715
+p:0013C9E9F477DBC2
 
 n:KassArrayEC
 a:KassArrayEC.dpz
 f:FA
 l:r
-v:8.6.4
-s:501760
-p:0011A9CDA24F9902
+v:8.6.8
+s:502755
+p:0011B5CDB0E06D63
 
 n:KassArrayFS
 a:KassArrayFS.dpz
-f:FAL
+f:FA
 l:r
-v:8.6.7
-s:1437168
-p:002D56DB5EFB1B09
+v:8.6.8
+s:1437771
+p:002D68DB04FC1B06
 
 n:KassArrayHC
 a:KassArrayHC.dpz
-f:FAL
+f:FA
 l:r
 v:8.6.7
 s:524999
@@ -251,8 +251,8 @@ u:GIT_LINK/KassArrayEC/GIT_PATH/DEFFILE
 a:KassArrayEC.apk
 f:FV
 l:r
-v:8.6.4
-s:25188341
+v:8.6.8
+s:25208821
 
 n:KassArrayHC
 u:GIT_LINK/KassArrayHC/GIT_PATH/DEFFILE
@@ -319,13 +319,13 @@ n:KassArrayDA
 f:FVD
 l:r
 i:MS_STORE/9P5JHTR36SDS
-v:8.6.4
+v:8.6.8
 
 n:KassArrayEC
 f:FVD
 l:r
 i:MS_STORE/9NGH9JN9KS2P
-v:8.6.4
+v:8.6.8
 
 n:KassArrayHC
 f:FVD
@@ -384,7 +384,7 @@ n:KassArrayEC
 f:FVD
 i:GP_STOREcom.RD_AAOW.KassArrayEC
 l:r
-v:8.6.4
+v:8.6.8
 
 n:KassArrayHC
 f:FVD
